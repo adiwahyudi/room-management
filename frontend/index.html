@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Room Management System</h1>
+        <h2>Buat Kamar</h2>
+        <form id="roomForm">
+            <input type="text" id="name" placeholder="Nama Kamar" required>
+            <input type="text" id="type" placeholder="Tipe Kamar" required>
+            <input type="number" id="price" placeholder="Harga" required>
+            <button type="submit">Tambah Kamar</button>
+        </form>
+
+        <h2>Daftar Kamar</h2>
+        <table id="roomsTable">
+            <thead>
+                <tr>
+                    <th>Nama Kamar</th>
+                    <th>Tipe Kamar</th>
+                    <th>Harga</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="roomsList">
+                <!-- Daftar kamar akan ditampilkan di sini -->
+            </tbody>
+        </table>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>
